@@ -1,0 +1,6 @@
+fastapi
+uvicorn[standard]
+torch
+Pillow
+open-clip-torch
+python-multipart
